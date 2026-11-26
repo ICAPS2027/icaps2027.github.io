@@ -82,6 +82,17 @@ All submissions will be made electronically via [EasyChair](https://easychair.or
 
 ICAPS-27 will follow a single round review process with an author feedback period providing authors the opportunity to respond to the reviews of their paper. During this period the authors will have the opportunity to provide a fixed-length response to the reviewers, but will not be permitted to include links to external materials or present additional results.
 
+## Reciprocal Reviewing
+To support a high-quality and sustainable peer-review process, ICAPS-27 will adopt a reciprocal reviewing policy. Each submission must have at least one author who serves on the ICAPS-27 Program Committee (PC) or Senior Program Committee (SPC), unless none of its authors meet the minimum qualifications below.
+
+*Minimum qualifications.* An author qualifies if they have (1) published at least one paper at a peer-reviewed conference in automated planning and scheduling or a related area (e.g., ICAPS, AAAI, IJCAI, SoCS, ECAI, NeurIPS, ICML, ICLR, AAMAS, RSS, ICRA, or IROS) and (2) prior reviewing experience for a peer-reviewed conference or journal, including as a sub-reviewer. Submissions are exempt if none of their authors meet both qualifications.
+
+*PC nomination and selection.* For submissions with at least one qualified author, at least one such author must either have accepted an invitation to serve on the ICAPS-27 PC or SPC or submit a self-nomination through the [PC self-nomination](/calls/pc_nominations/) by the abstract submission deadline (i.e., Dec 7). Self-nominations will be evaluated by the Program Chairs based on the candidate's expertise, reviewing experience, and the needs of the conference. A self-nomination does not guarantee an invitation; however, submissions will not be penalized if a self-nominated author is not selected.
+
+We encourage authors to designate a senior researcher whenever possible, rather than a junior student. PC members may recruit qualified sub-reviewers, including junior researchers and students, but remain responsible for the quality and timely completion of their assigned reviews.
+
+During abstract submission, authors will be asked to identify the co-author fulfilling this requirement or indicate that the submission qualifies for an exemption. Authors invited to serve on the PC are expected to fulfill their reviewing obligations. Failure to complete assigned reviews in a timely manner or to meet expected review-quality standards may result in the rejection of the associated submission(s), at the discretion of the Program Chairs.
+
 ## Double-blind requirements
 Submissions must be double-blind. Authors should omit their names and affiliations and refer to their own prior work in the third person. Acknowledgments and ethics statements must not contain information that identifies the authors.
 

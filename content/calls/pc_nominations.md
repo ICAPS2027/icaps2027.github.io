@@ -19,13 +19,13 @@ Reviewing will be managed through EasyChair. All committee members are expected 
 
 ## Reviewing Timeline
 All deadlines are 11:59 PM UTC-12.
-- Self-nomination deadline: November 26, 2026
+- Self-nomination deadline: December 7, 2026
 - Bidding: December 9–15, 2026
 - Reviews due: January 25, 2027
 - Author response: February 4–8, 2027
 - Discussion: February 9–19, 2027
 
 ## How to Apply
-Please fill in the [self-nomination form](https://docs.google.com/forms/d/e/1FAIpQLSfU8l1oxIqDgl2cUEIKc2DpUdXZs3BgiUSAaqp3w1uiXJSz2w/viewform) by November 26, 2026. The program chairs will review the nominations and send EasyChair invitations to selected candidates at the email address given in the form.
+Please fill in the [self-nomination form](https://docs.google.com/forms/d/e/1FAIpQLSfU8l1oxIqDgl2cUEIKc2DpUdXZs3BgiUSAaqp3w1uiXJSz2w/viewform) by December 7, 2026. The program chairs will review the nominations and send EasyChair invitations to selected candidates at the email address given in the form.
 
 For questions, contact: icaps-2027-organizers@googlegroups.com
