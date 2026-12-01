@@ -136,10 +136,10 @@ ICAPS-27 is an in-person conference. At least one author of each accepted paper 
 - *Author list:* authors may not be added to or removed from a paper after the paper submission deadline. Corrections to how an author's name is written, such as adding or removing a middle initial, are allowed.
 - *Title:* only minor changes to the title of a paper are allowed after submission.
 
-<!--
 ## Best Paper Awards and Journal Fast Track
-Following the ICAPS tradition, we will award the best paper and best student paper. These papers may also receive an invitation to submit an extended version to a top AI journal, such as the Journal of Artificial Intelligence Research (JAIR) or the Artificial Intelligence Journal (AIJ).
+Following the ICAPS tradition, ICAPS-27 will award a best paper and a best student paper. These papers will be invited to submit an extended version to either the Artificial Intelligence Journal (AIJ) or the Journal of Artificial Intelligence Research (JAIR), as part of the journals' award-winning paper tracks, which offer expedited review.
 
+<!--
 ## Policies
 1. By submitting or reviewing work at ICAPS-27, you agree to be bound by the [ICAPS code of conduct](code_of_conduct/) and by the [ICAPS COI policy](https://www.icaps-conference.org/wp-content/uploads/2024/06/ICAPS-Conflict-of-Interest-Policy.pdf).
 2. Authors and reviewers are expected to follow the [AAAI-26 policies](https://aaai.org/conference/aaai/aaai-26/policies-for-aaai-26-authors/) regarding use of AI-generated work: papers and reviews must be human-written but AI tools may be used to polish the author-written text.
