@@ -49,11 +49,11 @@ languageCode = 'en_US'
     url="/dates"
     weight = 2000
 # COMPETITIONS
-#  [[menu.main]]
-#    identifier = "competitions"
-#    name = "Competitions"
-#    url="/competitions"
-#    weight = 3000
+  [[menu.main]]
+    identifier = "competitions"
+    name = "Competitions"
+    url="/competitions"
+    weight = 3000
 #  [[menu.main]]
 #    identifier = "airlift"
 #    name = "Airlift Challenge"
