@@ -139,12 +139,12 @@ ICAPS-27 is an in-person conference. At least one author of each accepted paper 
 ## Best Paper Awards and Journal Fast Track
 Following the ICAPS tradition, ICAPS-27 will award a best paper and a best student paper. These papers will be invited to submit an extended version to either the Artificial Intelligence Journal (AIJ) or the Journal of Artificial Intelligence Research (JAIR), as part of the journals' award-winning paper tracks, which offer expedited review.
 
-<!--
 ## Policies
-1. By submitting or reviewing work at ICAPS-27, you agree to be bound by the [ICAPS code of conduct](code_of_conduct/) and by the [ICAPS COI policy](https://www.icaps-conference.org/wp-content/uploads/2024/06/ICAPS-Conflict-of-Interest-Policy.pdf).
-2. Authors and reviewers are expected to follow the [AAAI-26 policies](https://aaai.org/conference/aaai/aaai-26/policies-for-aaai-26-authors/) regarding use of AI-generated work: papers and reviews must be human-written but AI tools may be used to polish the author-written text.
-3. Papers that violate our submission or formatting rules may be rejected without review.
--->
+- *Code of conduct and conflicts of interest:* by submitting or reviewing work at ICAPS-27, you agree to be bound by the [ICAPS code of conduct](/code_of_conduct/) and by the [ICAPS COI policy](https://www.icaps-conference.org/wp-content/uploads/2024/06/ICAPS-Conflict-of-Interest-Policy.pdf).
+- *Generative AI in writing papers:* ICAPS-27 follows the [AAAI-27 policy](https://aaai.org/conference/aaai/aaai-27/policies-aaai-27-authors/). Authors may judiciously use generative AI tools, such as large language models and image generators, in preparing their papers, and need not disclose such use. Authors remain fully responsible for all submitted material, including the accuracy of every reference. AI tools cannot be listed as authors. When generative AI is part of the research method, the paper must describe its use as required under [Reproducibility](#reproducibility).
+- *Generative AI in reviewing:* reviews must reflect the reviewer's own reading and judgment of the paper. Submissions are confidential, so reviewers must not upload or paste any part of a submission into an AI tool. Reviewers may use AI tools to improve the language of text they wrote themselves.
+- *Hidden prompts:* submissions must not contain hidden text or instructions aimed at AI tools, such as prompts meant to influence AI-assisted reviewing. Such submissions will be rejected without review.
+- *Desk rejection:* papers may be rejected without review if they violate the submission or formatting rules, fall below a minimal standard of clarity needed for reviewing, or include hallucinated citations, i.e., references to works that do not exist. Plagiarism and hallucinated citations may also lead to further sanctions.
 
 For inquiries, contact: icaps-2027-organizers@googlegroups.com
 
