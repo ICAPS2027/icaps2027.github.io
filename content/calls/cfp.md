@@ -91,7 +91,7 @@ To support a high-quality and sustainable peer-review process, ICAPS-27 will ado
 
 We encourage authors to designate a senior researcher whenever possible, rather than a junior student. PC members may recruit qualified sub-reviewers, including junior researchers and students, but remain responsible for the quality and timely completion of their assigned reviews.
 
-During abstract submission, authors will be asked to identify the co-author fulfilling this requirement or indicate that the submission qualifies for an exemption. Authors invited to serve on the PC are expected to fulfill their reviewing obligations. Failure to complete assigned reviews in a timely manner or to meet expected review-quality standards may result in the rejection of the associated submission(s), at the discretion of the Program Chairs.
+During abstract submission, authors will be asked to identify the co-author fulfilling this requirement or indicate that the submission qualifies for an exemption. Authors invited to serve on the PC are expected to fulfill their reviewing obligations. Failure to complete assigned reviews in a timely manner, to meet expected review-quality standards, or to take part in the discussion of assigned papers may result in the rejection of the associated submission(s), at the discretion of the Program Chairs.
 
 ## Double-blind requirements
 Submissions must be double-blind. Authors should omit their names and affiliations and refer to their own prior work in the third person. Acknowledgments and ethics statements must not contain information that identifies the authors.
