@@ -80,6 +80,8 @@ Papers submitted to ICAPS-27 may not be submitted to other conferences or journa
 ## Submission Instructions
 All submissions will be made electronically via [EasyChair](https://easychair.org/conferences/?conf=icaps27), where authors select either the main track or the Planning Under a Different Name track. Submitted papers must be anonymous for double-blind reviewing, must adhere to the page limits of the relevant submission type (long or short), and must follow the author kit instructions for formatting. Failure to comply with these submission instructions will result in desk rejection.
 
+Reviewers bid on submissions by their titles and abstracts, so each submission must have its final title and a complete abstract by the abstract deadline. Submissions with a placeholder title or abstract (for example, "TBA" or filler text) will be deleted after the abstract deadline. After the abstract deadline, the title and abstract may only be revised in minor ways, such as clarifications and corrections, that keep the topic and contribution of the paper.
+
 ICAPS-27 will follow a single round review process with an author feedback period providing authors the opportunity to respond to the reviews of their paper. During this period the authors will have the opportunity to provide a fixed-length response to the reviewers, but will not be permitted to include links to external materials. The response may include brief additional results that answer a reviewer's question, but reviewers are asked not to request new experiments.
 
 ## Reciprocal Reviewing
