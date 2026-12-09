@@ -17,15 +17,19 @@ Nominees should have at least one peer-reviewed publication in automated plannin
 
 Reviewing will be managed through EasyChair. All committee members are expected to keep submissions confidential and to follow the [ICAPS Code of Conduct](https://www.icaps-conference.org/icaps-code-of-conduct/).
 
+## Emergency Reviewers
+Researchers who cannot take on a full reviewing load can volunteer as emergency reviewers by choosing this option in the self-nomination form. We call on emergency reviewers when we need additional reviews. Each emergency reviewer is assigned at most one paper and has about one week to review it. The requirements above apply to emergency reviewers too.
+
 ## Reviewing Timeline
 All deadlines are 11:59 PM UTC-12.
-- Self-nomination deadline: December 7, 2026
+- Self-nomination deadline: December 13, 2026 (extended from December 7)
+- Final invitations sent: December 14, 2026
 - Bidding: December 9–15, 2026
 - Reviews due: January 25, 2027
 - Author response: February 4–8, 2027
 - Discussion: February 9–19, 2027
 
 ## How to Apply
-Please fill in the [self-nomination form](https://docs.google.com/forms/d/e/1FAIpQLSfU8l1oxIqDgl2cUEIKc2DpUdXZs3BgiUSAaqp3w1uiXJSz2w/viewform) by December 7, 2026. The program chairs will review the nominations and send EasyChair invitations to selected candidates at the email address given in the form.
+Please fill in the [self-nomination form](https://docs.google.com/forms/d/e/1FAIpQLSfU8l1oxIqDgl2cUEIKc2DpUdXZs3BgiUSAaqp3w1uiXJSz2w/viewform) by December 13, 2026. The program chairs will review the nominations and send EasyChair invitations to selected candidates at the email address given in the form. Candidates invited on December 14 can bid until December 15.
 
 For questions, contact: icaps-2027-organizers@googlegroups.com
