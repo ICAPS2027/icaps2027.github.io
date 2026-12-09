@@ -1,7 +1,7 @@
 ---
 title: "Program Committee"
 date: 2026-12-09
-draft: false
+draft: true
 ---
 # ICAPS 2027 Program Committee
 

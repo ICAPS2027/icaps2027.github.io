@@ -447,12 +447,14 @@ languageCode = 'en_US'
     identifier = "organisation"
     name = "Committees"
     weight = 9000
-  [[menu.main]]
-    identifier = "pc"
-    name = "Program Committee"
-    url = "/organisation/program_committees"
-    parent = "organisation"
-    weight = 200
+  # Program Committee page: hidden during bidding and reviewing; publish after notification
+  # (set draft: false in content/organisation/program_committees.md and uncomment this entry)
+  # [[menu.main]]
+  #   identifier = "pc"
+  #   name = "Program Committee"
+  #   url = "/organisation/program_committees"
+  #   parent = "organisation"
+  #   weight = 200
   [[menu.main]]
     identifier = "conference_chairs"
     name = "Organizers"
