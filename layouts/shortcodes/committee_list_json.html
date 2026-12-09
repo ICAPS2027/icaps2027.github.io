@@ -1,0 +1,10 @@
+{{/* Committees as headed lists in columns: {"items": [{"position": ..., "people": [{"name": ..., "institution": ...}]}]} */}}
+{{ $data := resources.Get (.Get 0) | transform.Unmarshal }}
+{{ range $data.items }}
+<h2>{{ .position }}</h2>
+<ul style="columns: 18rem; column-gap: 2rem; list-style: none; padding-left: 0;">
+{{ range .people }}
+	<li style="break-inside: avoid; margin-bottom: 0.4rem;">{{ .name }}{{ with .institution }}<br/><span style="font-size: 0.9em; opacity: 0.75;">{{ . }}</span>{{ end }}</li>
+{{ end }}
+</ul>
+{{ end }}
