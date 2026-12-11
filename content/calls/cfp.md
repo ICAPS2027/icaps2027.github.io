@@ -60,8 +60,8 @@ Papers that do not address problems related to automated planning or scheduling 
 The reference timezone for all deadlines is UTC-12. That is, the deadline has not passed as long as there is still time anywhere in the world.
 - Abstract submission deadline: December 7, 2026, 11:59 PM UTC-12
 - Paper submission deadline: December 14, 2026, 11:59 PM UTC-12
-- Author response period: February 4-8, 2027
-- Notification: February 26, 2027
+- Author response period: February 19-23, 2027
+- Notification: March 19, 2027
 
 ## Author Guidelines
 We welcome submissions of both long (8 pages plus additional page(s) for references) and short (4 pages plus additional page(s) for references) papers. Whether the paper is long or short must be indicated at submission time. All papers submitted to ICAPS-27 must be formatted using the [AAAI-27 Author Kit](https://aaai.org/authorkit27/), but must follow the ICAPS-27 page limits stated here. Inclusion of the AAAI reproducibility checklist is not required.

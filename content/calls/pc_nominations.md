@@ -25,9 +25,10 @@ All deadlines are 11:59 PM UTC-12.
 - Self-nomination deadline: December 13, 2026 (extended from December 7)
 - Final invitations sent: December 14, 2026
 - Bidding: December 9–15, 2026
-- Reviews due: January 25, 2027
-- Author response: February 4–8, 2027
-- Discussion: February 9–19, 2027
+- Papers assigned: December 27, 2026
+- Reviews due: February 5, 2027
+- Author response: February 19–23, 2027
+- Discussion: February 24 – March 6, 2027
 
 ## How to Apply
 Please fill in the [self-nomination form](https://docs.google.com/forms/d/e/1FAIpQLSfU8l1oxIqDgl2cUEIKc2DpUdXZs3BgiUSAaqp3w1uiXJSz2w/viewform) by December 13, 2026. The program chairs will review the nominations and send EasyChair invitations to selected candidates at the email address given in the form. Candidates invited on December 14 can bid until December 15.
