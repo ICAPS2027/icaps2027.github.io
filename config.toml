@@ -159,6 +159,12 @@ languageCode = 'en_US'
     url = "/calls/pc_nominations"
     parent = "calls"
     weight = 20
+[[menu.main]]
+    identifier = "partnership_call"
+    name = "Call for Partnership"
+    url = "/calls/partnership_call"
+    parent = "calls"
+    weight = 30
 # [[menu.main]]
 #   identifier = "call_shadow_pc"
 #   name = "Call for Shadow PC Members"
