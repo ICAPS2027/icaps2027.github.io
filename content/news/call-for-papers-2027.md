@@ -16,3 +16,5 @@ Key dates (all deadlines at 11:59 PM UTC-12):
 - Author notification: February 26, 2027
 
 See the full [Call for Papers](/calls/cfp/) for scope, submission categories, and author guidelines.
+
+*Update (December 10, 2026): the author response period and the notification date have changed; see the [revised review timeline](/news/revised-review-timeline-2027/).*
